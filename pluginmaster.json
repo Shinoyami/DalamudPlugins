@@ -83,7 +83,7 @@
     "Author": "attick, daemitus, Khayle, Shinoyami",
     "Name": "XIV Combo Expanded - Alt version",
     "InternalName": "XIVComboExpanded",
-    "AssemblyVersion": "2.0.6.9",
+    "AssemblyVersion": "2.0.6.10",
     "Description": "Alternative XIV Combo Expanded build with additional Sage, Gunbreaker, and Dark Knight options.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -99,10 +99,10 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Shinoyami/XIVComboExpanded",
     "IconUrl": "https://raw.githubusercontent.com/Shinoyami/XIVComboExpanded/master/res/icon.png",
-    "DownloadLinkInstall": "https://github.com/Shinoyami/XIVComboExpanded/releases/download/sage-alt-v2.0.6.9/XIVComboExpanded-Alt-2.0.6.9.zip",
-    "DownloadLinkUpdate": "https://github.com/Shinoyami/XIVComboExpanded/releases/download/sage-alt-v2.0.6.9/XIVComboExpanded-Alt-2.0.6.9.zip",
-    "DownloadLinkTesting": "https://github.com/Shinoyami/XIVComboExpanded/releases/download/sage-alt-v2.0.6.9/XIVComboExpanded-Alt-2.0.6.9.zip",
-    "TestingAssemblyVersion": "2.0.6.9",
-    "Changelog": "Adds a Single Target option to replace Sonic Break with Double Down while No Mercy is active at level 90 or above, when Double Down is available and at least 2 cartridges are held."
+    "DownloadLinkInstall": "https://github.com/Shinoyami/XIVComboExpanded/releases/download/sage-alt-v2.0.6.10/XIVComboExpanded-Alt-2.0.6.10.zip",
+    "DownloadLinkUpdate": "https://github.com/Shinoyami/XIVComboExpanded/releases/download/sage-alt-v2.0.6.10/XIVComboExpanded-Alt-2.0.6.10.zip",
+    "DownloadLinkTesting": "https://github.com/Shinoyami/XIVComboExpanded/releases/download/sage-alt-v2.0.6.10/XIVComboExpanded-Alt-2.0.6.10.zip",
+    "TestingAssemblyVersion": "2.0.6.10",
+    "Changelog": "Simplifies the Gunbreaker Sonic Break-to-Double Down trigger: at level 90 or above, it changes whenever No Mercy is active."
   }
 ]
