@@ -22,10 +22,10 @@ Commands: `/ara`, `/ara on`, `/ara off`, and `/ara delay <milliseconds>`.
 
 ### MitPlan
 
-Displays editable fight timelines, filters assignments by selected job and party
-slot, shows advance mitigation warnings, and optionally displays the encounter's
-full phase-aware mechanic timeline. Default mitigation plans are based
-on PF / Ikuya / NAUR mitigation strategies where available. Use `/mitplan` to configure it.
+Calls out which mitigation to press and when, for all seven Ultimates, timed so one
+press covers as many hits as it can. It follows each phase as it really starts, keeps
+party and personal tank mits apart, picks the omnitank or tank-duo plan, and every
+entry can be edited in game. Use `/mitplan` to open it.
 
 ### MitPlan Recorder
 
