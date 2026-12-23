@@ -12,20 +12,13 @@
 
 ## Plugins
 
-### Auto Raise Accept
+Each plugin has its own repository. This one only holds the list Dalamud reads.
 
-Automatically clicks **Accept** on an incoming Raise dialog. It identifies the
-game's resurrection agent and selects the first physical button, so it does not
-depend on the raising player's name.
-
-Commands: `/ara`, `/ara on`, `/ara off`, and `/ara delay <milliseconds>`.
-
-### MitPlan
-
-Calls out which mitigation to press and when, for all seven Ultimates and M9S to M12S, timed so one
-press covers as many hits as it can. It follows each phase as it really starts, keeps
-party and personal tank mits apart, picks the omnitank or tank-duo plan, and every
-entry can be edited in game. Use `/mitplan` to open it.
+| Plugin | What it does |
+|---|---|
+| [MitPlan](https://github.com/Shinoyami/MitPlan) | Calls out which mitigation to press and when, in all seven Ultimates, M9S to M12S and your own timelines |
+| [Auto Raise Accept](https://github.com/Shinoyami/AutoRaiseAccept) | Accepts incoming raises |
+| [XIV Combo Expanded - Alt version](https://github.com/Shinoyami/XIVComboExpanded) | XIV Combo Expanded with extra Sage, Gunbreaker and Dark Knight options |
 
 ## Disclaimer
 
