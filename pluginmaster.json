@@ -35,7 +35,7 @@
     "InternalName": "MitPlan",
     "IconUrl": "https://raw.githubusercontent.com/Shinoyami/MitPlan/main/images/icon.png",
     "DownloadCount": 197,
-    "AssemblyVersion": "2.8.2.0",
+    "AssemblyVersion": "2.8.3.0",
     "Description": "A plugin to remind you which mitigation you should use. Official presets use NAUR sheets.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -50,11 +50,11 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Shinoyami/MitPlan",
-    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.2.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.2.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.2.0/latest.zip",
-    "TestingAssemblyVersion": "2.8.2.0",
-    "Changelog": "- New icon.\n- Removed the import from BMR. Timelines can still be picked from cactbot, which also brings what keeps the clock right."
+    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.3.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.3.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.3.0/latest.zip",
+    "TestingAssemblyVersion": "2.8.3.0",
+    "Changelog": "- Callouts no longer end in NOW. They count down to the press (\"in 5\"), then say \"use now\" with the seconds left until the hit.\n- A callout goes away when the hit lands, so the \"Keep on screen after the hit\" setting is gone."
   },
   {
     "Author": "attick, daemitus, Khayle, Shinoyami",
