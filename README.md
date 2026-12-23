@@ -22,7 +22,7 @@ Commands: `/ara`, `/ara on`, `/ara off`, and `/ara delay <milliseconds>`.
 
 ### MitPlan
 
-Calls out which mitigation to press and when, for all seven Ultimates, timed so one
+Calls out which mitigation to press and when, for all seven Ultimates and M9S to M12S, timed so one
 press covers as many hits as it can. It follows each phase as it really starts, keeps
 party and personal tank mits apart, picks the omnitank or tank-duo plan, and every
 entry can be edited in game. Use `/mitplan` to open it.
