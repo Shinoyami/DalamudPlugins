@@ -34,7 +34,7 @@
     "Name": "MitPlan",
     "InternalName": "MitPlan",
     "DownloadCount": 197,
-    "AssemblyVersion": "2.5.1.1",
+    "AssemblyVersion": "2.6.0.0",
     "Description": "A plugin to remind you which mitigation you should use. Official presets use NAUR sheets.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -49,11 +49,11 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Shinoyami/MitPlan",
-    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.5.1.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.5.1.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.5.1.1/latest.zip",
-    "TestingAssemblyVersion": "2.5.1.1",
-    "Changelog": "Community plans can be sorted by votes, downloads or date. New in 2.5: share plans with the community and vote, no login needed. Sync your own plan with a logged pull and separate its phases. Copy any plan to change it; official plans are locked now, and your earlier changes to them are in My Plans."
+    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.6.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.6.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.6.0.0/latest.zip",
+    "TestingAssemblyVersion": "2.6.0.0",
+    "Changelog": "New plans start with a name. Every fight you enter is saved to pick its ID from, also while logging is off. Separate phase is one button. Delete your own plans, also the ones you uploaded."
   },
   {
     "Author": "attick, daemitus, Khayle, Shinoyami",
