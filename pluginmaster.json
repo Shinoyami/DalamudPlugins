@@ -34,7 +34,7 @@
     "Name": "MitPlan",
     "InternalName": "MitPlan",
     "DownloadCount": 197,
-    "AssemblyVersion": "2.6.2.1",
+    "AssemblyVersion": "2.7.0.0",
     "Description": "A plugin to remind you which mitigation you should use. Official presets use NAUR sheets.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -49,11 +49,11 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Shinoyami/MitPlan",
-    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.6.2.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.6.2.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.6.2.1/latest.zip",
-    "TestingAssemblyVersion": "2.6.2.1",
-    "Changelog": "My Plans is a table with buttons on every plan: Use as priority, Edit, Delete, Make a copy and Upload to community. The sheet part shows when you edit a plan."
+    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.7.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.7.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.7.0.0/latest.zip",
+    "TestingAssemblyVersion": "2.7.0.0",
+    "Changelog": "New Timelines tab with every pull you recorded. Copy one and paste it into the first cell below Phase in the preset sheet, then you only have to add the mits."
   },
   {
     "Author": "attick, daemitus, Khayle, Shinoyami",
