@@ -34,7 +34,7 @@
     "Name": "MitPlan",
     "InternalName": "MitPlan",
     "DownloadCount": 197,
-    "AssemblyVersion": "2.7.0.0",
+    "AssemblyVersion": "2.8.0.0",
     "Description": "A plugin to remind you which mitigation you should use. Official presets use NAUR sheets.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -49,11 +49,11 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Shinoyami/MitPlan",
-    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.7.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.7.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.7.0.0/latest.zip",
-    "TestingAssemblyVersion": "2.7.0.0",
-    "Changelog": "New Timelines tab with every pull you recorded. Copy one and paste it into the first cell below Phase in the preset sheet, then you only have to add the mits."
+    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.0.0/latest.zip",
+    "TestingAssemblyVersion": "2.8.0.0",
+    "Changelog": "- The Timelines tab can now pick a timeline from cactbot's GitHub or from BossMod Reborn's (BMR). Picking one copies it, ready to paste into the preset.\n- BMR's times can be some seconds off late in a phase, and the start of its phases is a guess, so check them in a pull.\n- My Plans always opens on the list of your plans."
   },
   {
     "Author": "attick, daemitus, Khayle, Shinoyami",
