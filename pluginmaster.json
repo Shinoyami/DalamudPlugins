@@ -33,8 +33,9 @@
     "Author": "Shinoyami",
     "Name": "MitPlan",
     "InternalName": "MitPlan",
+    "IconUrl": "https://raw.githubusercontent.com/Shinoyami/MitPlan/main/images/icon.png",
     "DownloadCount": 197,
-    "AssemblyVersion": "2.8.1.0",
+    "AssemblyVersion": "2.8.2.0",
     "Description": "A plugin to remind you which mitigation you should use. Official presets use NAUR sheets.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -49,11 +50,11 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Shinoyami/MitPlan",
-    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.1.0/latest.zip",
-    "TestingAssemblyVersion": "2.8.1.0",
-    "Changelog": "- The Timeline tab of your own plans can now pick a timeline from BMR's GitHub, next to the cactbot one.\n- BMR only has the mechanics. The mits in your plan and what keeps its clock right stay."
+    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.2.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.8.2.0/latest.zip",
+    "TestingAssemblyVersion": "2.8.2.0",
+    "Changelog": "- New icon.\n- Removed the import from BMR. Timelines can still be picked from cactbot, which also brings what keeps the clock right."
   },
   {
     "Author": "attick, daemitus, Khayle, Shinoyami",
