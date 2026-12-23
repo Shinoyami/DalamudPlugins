@@ -33,7 +33,7 @@
     "Author": "Shinoyami",
     "Name": "MitPlan",
     "InternalName": "MitPlan",
-    "AssemblyVersion": "2.3.0.0",
+    "AssemblyVersion": "2.4.0.0",
     "Description": "Calls out your mitigation so one press covers as many hits as it can. Follows each phase as it really starts, keeps party and personal tank mits apart, picks omnitank or tank-duo plans, and lets you edit everything in game.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -48,11 +48,11 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Shinoyami/DalamudPlugins",
-    "DownloadLinkInstall": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.3.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.3.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.3.0.0/latest.zip",
-    "TestingAssemblyVersion": "2.3.0.0",
-    "Changelog": "Adds M9S, M10S, M11S and M12S. M9S callouts follow the Spread or Amp order the boss picks in the cells, and M12S pulls from the checkpoint start in P2."
+    "DownloadLinkInstall": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.4.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.4.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.4.0.0/latest.zip",
+    "TestingAssemblyVersion": "2.4.0.0",
+    "Changelog": "Adds My fights: add any fight yourself. Start logging to save its ID and pulls, fill in the preset mit sheet, then add it by link or file. Nicknames and other jobs' equivalent skills are understood."
   },
   {
     "Author": "Shinoyami",
