@@ -33,7 +33,7 @@
     "Author": "Shinoyami",
     "Name": "MitPlan",
     "InternalName": "MitPlan",
-    "AssemblyVersion": "2.0.0.0",
+    "AssemblyVersion": "2.1.0.0",
     "Description": "Calls out your mitigation so one press covers as many hits as it can. Follows each phase as it really starts, keeps party and personal tank mits apart, picks omnitank or tank-duo plans, and lets you edit everything in game.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -48,11 +48,11 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Shinoyami/DalamudPlugins",
-    "DownloadLinkInstall": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.0.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.0.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.0.0.0/latest.zip",
-    "TestingAssemblyVersion": "2.0.0.0",
-    "Changelog": "Rebuilt from scratch. Plans for UCoB, UWU, TEA, DSR, TOP, FRU and DMU; one press covers as many hits as it can; every phase has its own clock that starts when the phase really starts; party and personal tank mits are separate, with omnitank or tank-duo plans; everything can be edited in game. Old settings are backed up but not carried over, and the Savage placeholder presets are removed."
+    "DownloadLinkInstall": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.1.0.0/latest.zip",
+    "TestingAssemblyVersion": "2.1.0.0",
+    "Changelog": "Choose what a callout shows: skill icon, skill name, description and countdown can each be turned on or off under Settings > Look."
   },
   {
     "Author": "Shinoyami",
