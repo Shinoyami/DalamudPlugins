@@ -34,7 +34,7 @@
     "Name": "MitPlan",
     "InternalName": "MitPlan",
     "DownloadCount": 197,
-    "AssemblyVersion": "2.6.1.0",
+    "AssemblyVersion": "2.6.2.0",
     "Description": "A plugin to remind you which mitigation you should use. Official presets use NAUR sheets.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -49,11 +49,11 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Shinoyami/MitPlan",
-    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.6.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.6.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.6.1.0/latest.zip",
-    "TestingAssemblyVersion": "2.6.1.0",
-    "Changelog": "Entering a fight changes to its official plan, or to your own plan with Priority ticked. Write a name in My Plans to make a new plan. A warning shows when a plan has no fight ID."
+    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.6.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.6.2.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.6.2.0/latest.zip",
+    "TestingAssemblyVersion": "2.6.2.0",
+    "Changelog": "My Plans is a table with buttons on every plan: Use as priority, Edit, Delete, Make a copy and Upload to community. The sheet part shows when you edit a plan."
   },
   {
     "Author": "attick, daemitus, Khayle, Shinoyami",
