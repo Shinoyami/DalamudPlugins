@@ -52,7 +52,7 @@
     "DownloadLinkUpdate": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.2.0.1/latest.zip",
     "DownloadLinkTesting": "https://github.com/Shinoyami/DalamudPlugins/releases/download/MitPlan-v2.2.0.1/latest.zip",
     "TestingAssemblyVersion": "2.2.0.1",
-    "Changelog": "Phases now start when their own boss appears, in all seven Ultimates. Where the gap after a kill is fixed, the next phase starts counting as soon as the boss is gone. DSR pulls from the checkpoint start in P2 instead of P1."
+    "Changelog": ""
   },
   {
     "Author": "Shinoyami",
