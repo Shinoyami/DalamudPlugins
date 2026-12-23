@@ -62,7 +62,6 @@ A press that is still on cooldown from an earlier one in the same phase is marke
 - `/mitplan tl` shows or hides the mechanic timeline
 - `/mitplan log` starts or stops logging
 
-MitPlan Recorder can send its recordings here; they arrive as custom plans.
 
 ## Code
 

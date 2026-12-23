@@ -1,9 +1,0 @@
-<Project Sdk="Dalamud.NET.Sdk/15.0.0">
-  <PropertyGroup>
-    <Authors>Shinoyami</Authors>
-    <Version>0.1.0.5</Version>
-    <LangVersion>preview</LangVersion>
-    <Nullable>enable</Nullable>
-    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-  </PropertyGroup>
-</Project>

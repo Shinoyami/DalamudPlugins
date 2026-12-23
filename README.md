@@ -27,12 +27,6 @@ press covers as many hits as it can. It follows each phase as it really starts, 
 party and personal tank mits apart, picks the omnitank or tank-duo plan, and every
 entry can be edited in game. Use `/mitplan` to open it.
 
-### MitPlan Recorder
-
-Records enemy casts and abilities into an editable encounter timeline, supports
-phase-specific cast anchors and CSV mitigation imports, and sends reviewed plans
-directly to MitPlan with the recorded encounter timeline included. Use `/mitrec` to open it.
-
 ## Disclaimer
 
 Dalamud plugins are third-party tools. Use them at your own risk.
