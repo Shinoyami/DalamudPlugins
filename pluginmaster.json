@@ -33,7 +33,7 @@
     "Author": "Shinoyami",
     "Name": "MitPlan",
     "InternalName": "MitPlan",
-    "AssemblyVersion": "2.4.1.0",
+    "AssemblyVersion": "2.5.0.0",
     "Description": "Calls out your mitigation so one press covers as many hits as it can. Follows each phase as it really starts, keeps party and personal tank mits apart, picks omnitank or tank-duo plans, and lets you edit everything in game.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -48,11 +48,11 @@
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Shinoyami/MitPlan",
-    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.4.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.4.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.4.1.0/latest.zip",
-    "TestingAssemblyVersion": "2.4.1.0",
-    "Changelog": "My fights: make a timeline or add your sheet first and pick the fight later. Everything can be edited inside a duty, even during a pull."
+    "DownloadLinkInstall": "https://github.com/Shinoyami/MitPlan/releases/download/v2.5.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Shinoyami/MitPlan/releases/download/v2.5.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Shinoyami/MitPlan/releases/download/v2.5.0.0/latest.zip",
+    "TestingAssemblyVersion": "2.5.0.0",
+    "Changelog": "Share plans with the community and vote, no login needed. Sync your own plan with a logged pull and separate its phases. Copy any plan to change it; official plans are locked now, and your earlier changes to them are in My Plans."
   },
   {
     "Author": "attick, daemitus, Khayle, Shinoyami",
